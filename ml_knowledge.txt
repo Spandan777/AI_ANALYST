@@ -1,0 +1,11 @@
+Random Forest models perform well on tabular datasets with nonlinear feature interactions.
+
+Logistic Regression performs best when relationships between features and target are approximately linear.
+
+Support Vector Machines are sensitive to feature scaling and kernel choice.
+
+Decision Trees can overfit small datasets but capture complex rule-based relationships.
+
+High feature importance concentration indicates strong predictive signal in limited variables.
+
+Low model performance across all algorithms may indicate weak dataset signal or noisy features.
